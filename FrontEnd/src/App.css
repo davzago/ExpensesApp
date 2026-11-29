@@ -6,6 +6,12 @@
 
 .main-content {
   flex: 1;
+  min-width: 0;
   padding: 40px;
   text-align: left;
+}
+
+@media (max-width: 600px) {
+  .app-layout { flex-direction: column; }
+  .main-content { padding: 24px 16px; }
 }
